@@ -1,7 +1,7 @@
 
 
 body {
-  background: rgb(255, 255, 255);
+  background: rgb(7, 7, 7);
   color: rgb(3, 227, 252);
   font-family: Arial, Georgia, sans-serif;
 }
@@ -106,8 +106,21 @@ p {
 
 
 
+/* Snake Code */
 
+#TESG {
+  display: flex;
+  justify-content: center;
+  width: 99vw;
+}
 
+#S_G {
+  display: flex;
+  justify-content: center;
+  width: 99vw;
+}
+
+/*footer code*/
 
 footer {
   width:99vw;

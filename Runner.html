@@ -18,7 +18,7 @@
 
 
 <body>
-  <canvas id="canvas" width="640" height="480"></canvas>
+  <canvas id="canvas" width="1525" height="650 "></canvas>
   <script>
     var canvas = document.getElementById("canvas");
     var ctx = canvas.getContext("2d");
@@ -28,9 +28,9 @@
       this.height = height;
     }
     var world = {
-      height: 480,
-      width: 640,
-      gravity: 10,
+      height: 650,
+      width: 1525,
+      gravity: 5,
       highestFloor: 240,
       speed: 5,
       distanceTravelled: 0,
@@ -152,7 +152,7 @@
         this.applyGravity();
       },
       draw: function() {
-        ctx.fillStyle = "green";
+        ctx.fillStyle = "rgb(220, 23, 227)";
         ctx.fillRect(player.x, player.y - player.height, this.height, this.width);
       }
     };
@@ -168,107 +168,6 @@
   </script>
 </body>
 
-
-
-
-
-
-
-<!--  
-<body> 
-  <canvas id="canvas" width="640"height="480"></canvas>
-  <script>
-    var canvas = document.getElementById("canvas");
-    var ctx =canvas.getContext("2d");
-    function floor(x, height) {
-      this.x = x;
-      this.width = 700;
-      this.height = height;
-    }
-    var world = {
-      height: 480,
-      width: 640,
-      gravity: 10,
-      floorTiles: [
-        new floor(0, 140)
-      ],
-      draw: function() {
-      }
-    };
-
-    draw: function() {
-      ctx.fillStyle = "white";
-      ctx.fillRect(0, 0, this.width, this.height);
-    }
-  </script>
-</body>
-
--->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- testing the code for a game.
-<main>
- <header>
-   <h1 class="handjet-<uniquifier>">Totaly Epic Runner Game (TERG) </h1>
-   <p class="handjet-<uniquifier>"> In this game your goal is to get as far as you can. There is no end.</p>
- </header>
-
- <body>
-
-
-
-<table>
-    <thead>
-    <tr>
-      <th class="handjet-<uniquifier>">Score</th>
-    </tr>
-    </thead>
-    <tbody>
-    <tr>
-      <td class="handjet-<uniquifier>"> *Your score here* </td>
-    </tr>
-    </tbody>
-  </table>
-
-
-  <section id="runner-img">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwZUJerNWwJhQt5dPt2D2VW0UQWvrVi8Z6HS0NH6Rj8w&s=10">
-  </section>
-
-  -->
-  <!--- This is how to put a comment in HTML for future referance. :D  )---> 
- 
-
-<!-- 
-</main>
--->
-</body>
 
 <footer> 
     <p class="handjet-<uniquifier>"> Last updated: 10/22/26 </p>

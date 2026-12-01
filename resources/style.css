@@ -1,9 +1,16 @@
-
-
 body {
   background: rgb(7, 7, 7);
   color: rgb(3, 227, 252);
   font-family: Arial, Georgia, sans-serif;
+  display: flex;
+  flex-wrap: wrap;
+  width: 99vw;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  width: 100%;
 }
 
 nav {
@@ -22,26 +29,28 @@ a {
 }
 
 a:hover {
-color: rgb(9, 221, 236);
-font-weight: bold;
-font-style: italic;
+  color: rgb(9, 221, 236);
+  font-weight: bold;
+  font-style: italic;
 }
 
 header {
   display: flex;
-  text-align:center;
+  text-align: center;
   justify-content: center;
   width: 99vw;
   border: 3px solid white;
   flex-direction: column;
 }
 
-table, tr, th {
+table,
+tr,
+th {
   color: rgb(231, 84, 128);
   font-family: serif;
   font-weight: bold;
   justify-content: center;
-  
+
 }
 
 h2 {
@@ -69,7 +78,7 @@ p {
 }
 
 
-/* Tic Tac Toe code*/ 
+/* Tic Tac Toe code*/
 
 #ttt-img {
   display: flex;
@@ -90,6 +99,7 @@ p {
 #respond {
   background-color: rgb(3, 227, 252);
 }
+
 #respond:hover {
   background-color: rgb(150, 175, 217);
 }
@@ -123,6 +133,8 @@ p {
 /*footer code*/
 
 footer {
-  width:99vw;
-}
+  width: 100%;
+  justify-content: center;
+  align-items: center;
 
+}

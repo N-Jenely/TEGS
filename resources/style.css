@@ -130,6 +130,19 @@ p {
   width: 99vw;
 }
 
+
+
+/* secret */
+
+.Secret {
+  font-size: 3px;
+  padding: 1px 2px;
+  line-height: 1;
+  border-width: 1px;
+}
+
+
+
 /*footer code*/
 
 footer {

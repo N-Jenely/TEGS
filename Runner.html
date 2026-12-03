@@ -15,9 +15,6 @@
 
 
 
-<!-- Remove this. I was just testing to see if I was getting my code right. And try to get it so the background can go back to the original color, black. -->
-
-
 <body>
   <canvas id="canvas" width="1525" height="650 "></canvas>
   <script>
@@ -153,7 +150,7 @@
         this.applyGravity();
       },
       draw: function () {
-        ctx.fillStyle = "rgb(220, 23, 227)";
+        ctx.fillStyle = "rgb(220, 23, 227)"    ;
         ctx.fillRect(player.x, player.y - player.height, this.height, this.width);
       }
     };

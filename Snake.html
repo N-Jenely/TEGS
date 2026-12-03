@@ -141,7 +141,7 @@
           var currentXoffset = 0;
           line.forEach(function checkCharacter(character) {
             if (character == '#') {
-              ctx.fillStyle = "white";
+              ctx.fillStyle = "rgb()";
               ctx.fillRect(currentXoffset, currentYoffset, graphics.squareSize, graphics.squareSize);
             }
             currentXoffset += graphics.squareSize;
@@ -161,8 +161,8 @@
         var ctx = graphics.canvas.getContext("2d");
         ctx.clearRect(0, 0, graphics.canvas.width, graphics.canvas.height);
         graphics.drawBoard(ctx);
-        graphics.draw(ctx, game.fruit, "red");
-        graphics.draw(ctx, snake.parts, "rgb(220, 23, 227)");
+        graphics.draw(ctx, game.fruit, "rgb(154, 204, 245)");
+        graphics.draw(ctx, snake.parts, "rgb(245, 154, 236)");
       }
     };
     var gameControl = {
